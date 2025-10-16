@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HWTumakov", "HWTumakov\HWTumakov.csproj", "{D628E3D8-A5DB-4F17-A413-0D7B8737EF3E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HWLatypova", "HWLatypova\HWLatypova.csproj", "{8AD2F497-0329-4CB6-9BD4-58E9A10F305E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D628E3D8-A5DB-4F17-A413-0D7B8737EF3E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D628E3D8-A5DB-4F17-A413-0D7B8737EF3E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D628E3D8-A5DB-4F17-A413-0D7B8737EF3E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D628E3D8-A5DB-4F17-A413-0D7B8737EF3E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8AD2F497-0329-4CB6-9BD4-58E9A10F305E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8AD2F497-0329-4CB6-9BD4-58E9A10F305E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8AD2F497-0329-4CB6-9BD4-58E9A10F305E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8AD2F497-0329-4CB6-9BD4-58E9A10F305E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C7C4AA2B-4DC2-458B-B5E3-2DB911B5ED96}
+	EndGlobalSection
+EndGlobal
